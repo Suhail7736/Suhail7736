@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Suhail
 
-### 🚀 Aspiring Data Scientist | Machine Learning Enthusiast
+### 🚀 AI & Data Science Graduate | Python Developer | Machine Learning | Deep Learning | Generative AI | Computer Vision | Building Practical AI Solutions
 
 I'm passionate about building real-world AI and Data Science applications using Python, Machine Learning, Deep Learning, and Data Analytics.
 
